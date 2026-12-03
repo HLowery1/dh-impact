@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harmony Impact | Digital Equity and Economic Mobility in Charlotte</title>
+<meta name="description" content="Harmony Impact is a Charlotte digital-equity initiative helping small businesses and nonprofits get found, grow, and create local jobs, starting with Black-owned businesses and historically underinvested neighborhoods.">
+<meta property="og:title" content="Harmony Impact">
+<meta property="og:description" content="Bridging the digital divide. Building stronger communities.">
+<link rel="canonical" href="https://impact.digitalharmony.co/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Fraunces:ital,wght@1,600&family=DM+Mono:wght@500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Harmony Impact","url":"https://impact.digitalharmony.co/","slogan":"Bridging the digital divide. Building stronger communities.","parentOrganization":{"@type":"Organization","name":"Digital Harmony","url":"https://www.digitalharmony.co"},"areaServed":"Charlotte, NC","email":"hello@digitalharmony.co","telephone":"+1-980-228-6695","description":"Digital access, education, and economic empowerment for Charlotte small businesses and nonprofits."}
+</script>
+<style>
+:root{--ink:#161616;--lav:#F4F3FF;--lime:#C2FA0F;--violet:#5445FF;--coral:#EE6A4D;--pink:#FFB3C0;--sky:#A8DCFF;--butter:#FFE58A;--muted:#55545E;--dark2:#1f1f24}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:Montserrat,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--lav);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.mono{font-family:'DM Mono',ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;font-size:13px}
+.script{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:600;letter-spacing:-.01em;text-transform:none}
+.paper{background-image:linear-gradient(rgba(84,69,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(84,69,255,.07) 1px,transparent 1px);background-size:32px 32px}
+nav{position:sticky;top:0;z-index:30;background:rgba(244,243,255,.93);backdrop-filter:blur(8px);border-bottom:2px solid var(--ink)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:19px;letter-spacing:-.02em;text-decoration:none}
+.logo i{width:32px;height:32px;border-radius:50%;background:var(--lime);border:2px solid var(--ink);display:inline-flex;align-items:center;justify-content:center;font-family:Fraunces,serif;font-style:italic;font-weight:600;font-size:20px;padding-bottom:2px}
+.logo span{background:var(--pink);border:2px solid var(--ink);border-radius:999px;padding:2px 10px;font-size:14px;font-weight:800;transform:rotate(-3deg);display:inline-block}
+.navlinks{display:flex;gap:24px;align-items:center;font-weight:700;font-size:15px}
+.navlinks a{text-decoration:none}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--lime);font-weight:800;text-decoration:none;padding:15px 26px;border-radius:999px;font-size:16px;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--violet);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--violet)}
+.btn.white{background:#fff;color:var(--ink);box-shadow:4px 4px 0 var(--ink)}
+.btn.lime{background:var(--lime);color:var(--ink);box-shadow:4px 4px 0 var(--ink)}
+/* hero */
+.hero{position:relative;padding:68px 0 84px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:44px;align-items:center}
+.pill{display:inline-flex;gap:8px;align-items:center;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:7px 15px;font-weight:800;font-size:13.5px}
+.pill b{width:10px;height:10px;border-radius:50%;background:var(--coral);flex:none}
+.hero h1{font-weight:900;font-size:clamp(48px,7.2vw,100px);line-height:1.02;letter-spacing:-.055em;margin:24px 0 12px;text-transform:lowercase}
+.hl{background:var(--lime);padding:0 .1em;line-height:.9;display:inline-block;border-radius:.16em}
+.hero .sub{font-size:clamp(28px,3.5vw,44px);color:var(--violet);line-height:1.05}
+.hero p.lede{font-size:clamp(17px,1.7vw,19.5px);max-width:580px;margin-top:24px;color:#2f2e36}
+.hero p.lede b{font-weight:800}
+.ctas{display:flex;gap:16px;flex-wrap:wrap;margin-top:32px}
+.focus{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.focus span{border:2px solid var(--ink);border-radius:999px;padding:6px 12px;font-weight:800;font-size:13px;background:#fff}
+/* dashboard visual */
+.dash-wrap{position:relative;justify-self:center;width:min(410px,100%)}
+.dash{background:#fff;border:2px solid var(--ink);border-radius:30px;padding:22px;box-shadow:10px 10px 0 var(--ink);position:relative;z-index:2}
+.dash-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.dash-top b{font-weight:900;font-size:17px;letter-spacing:-.02em}
+.dash-top span{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.1em;border:2px solid var(--ink);border-radius:999px;padding:4px 10px;background:var(--lime)}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.kpi{border:2px solid var(--ink);border-radius:18px;padding:14px}
+.kpi small{display:block;font-weight:700;font-size:12.5px;color:var(--muted);line-height:1.25}
+.kpi b{display:block;font-weight:900;font-size:30px;letter-spacing:-.04em;line-height:1.1;margin-top:6px}
+.kpi:nth-child(1){background:var(--pink)}.kpi:nth-child(2){background:var(--sky)}.kpi:nth-child(3){background:var(--butter)}.kpi:nth-child(4){background:var(--lav)}
+.bars{display:flex;align-items:flex-end;gap:8px;height:90px;margin-top:16px;border-bottom:2px solid var(--ink);padding:0 4px}
+.bars i{flex:1;background:var(--violet);border:2px solid var(--ink);border-bottom:0;border-radius:8px 8px 0 0}
+.bars i:last-child{background:var(--lime)}
+.axis{display:flex;justify-content:space-between;font-family:'DM Mono',monospace;font-size:10.5px;color:var(--muted);margin-top:6px;letter-spacing:.06em}
+.sticker{position:absolute;z-index:3;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:900;border:2px solid var(--ink)}
+.s1{left:-40px;top:-30px;width:108px;height:108px;border-radius:50%;background:var(--coral);color:#fff;transform:rotate(-12deg);font-size:14px;line-height:1.1}
+.s2{right:-18px;bottom:-22px;background:var(--butter);border-radius:16px;padding:10px 14px;transform:rotate(6deg);font-size:14px}
+.illus{font-family:'DM Mono',monospace;font-size:11px;color:var(--muted);text-align:left;margin-top:34px;letter-spacing:.06em}
+.art-wrap{position:relative;justify-self:center;width:min(500px,100%);padding-bottom:30px}
+.art{background:#fff;border:2px solid var(--ink);border-radius:36px;box-shadow:10px 10px 0 var(--ink);padding:6px;overflow:hidden}
+.art svg{display:block;width:100%;height:auto}
+.art-wrap .s1{left:-22px;top:auto;bottom:6px;width:auto;height:auto;border-radius:999px;padding:10px 16px;background:var(--pink);color:var(--ink);transform:rotate(-5deg);font-size:14px}
+.art-wrap .s2{right:-14px;bottom:auto;top:-18px;background:var(--butter);border-radius:16px;padding:10px 14px;transform:rotate(5deg);font-size:14px}
+.mission{padding:96px 0 90px}
+.mission-card{max-width:980px;margin:0 auto;text-align:center}
+.mission-line{font-weight:900;font-size:clamp(32px,4.6vw,58px);line-height:1.02;letter-spacing:-.045em;margin-top:20px}
+.mission-line .script{color:var(--violet);display:block;margin-top:6px}
+.mission-sub{font-size:clamp(17px,1.8vw,20px);color:#2f2e36;max-width:760px;margin:24px auto 0}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:52px}
+.pillar{border:2px solid var(--ink);border-radius:26px;padding:28px;box-shadow:6px 6px 0 var(--ink)}
+.pillar h3{font-weight:900;font-size:26px;letter-spacing:-.03em;margin:8px 0 6px}
+.pillar p{font-size:16px}
+@media (max-width:980px){.pillars{grid-template-columns:1fr}}
+.marquee{background:var(--ink);color:var(--lime);overflow:hidden;white-space:nowrap}
+.marquee div{display:inline-block;padding:16px 0;font-weight:900;font-size:20px;letter-spacing:.02em;animation:scroll 34s linear infinite}
+.marquee span{margin:0 22px;color:var(--pink)}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+section{padding:100px 0}
+.sec-head{text-align:center;margin-bottom:50px}
+.tag{display:inline-block;background:#fff;color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:6px 14px;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;transform:rotate(-2deg)}
+h2{font-weight:900;font-size:clamp(38px,5.4vw,68px);line-height:.98;letter-spacing:-.045em;margin-top:16px;text-transform:lowercase}
+h2 .script{color:var(--violet)}
+.sec-head p{max-width:640px;margin:18px auto 0;color:var(--muted);font-size:18px}
+.dark{background:var(--ink);color:#fff}
+.dark h2{color:#fff}.dark h2 .script{color:var(--lime)}
+.dark .sec-head p{color:#CFCDD8}
+/* need */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.stat{border:2px solid #3b3b44;border-radius:28px;padding:32px;background:var(--dark2)}
+.stat b{display:block;white-space:nowrap;font-weight:900;font-size:clamp(40px,4.4vw,58px);letter-spacing:-.05em;line-height:1}
+.stat p{color:#CFCDD8;margin-top:14px;font-size:16px}
+.stat cite{display:block;margin-top:14px;font-style:normal;font-family:'DM Mono',monospace;font-size:11.5px;letter-spacing:.06em;color:#8E8C99}
+.stat:nth-child(1) b{color:var(--lime)}.stat:nth-child(2) b{color:var(--pink)}.stat:nth-child(3) b{color:var(--sky)}
+.gap{margin-top:22px;background:var(--violet);border:2px solid var(--ink);border-radius:28px;padding:36px 40px;display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;align-items:center}
+.gap h3{font-weight:900;font-size:clamp(28px,3.4vw,42px);line-height:1;letter-spacing:-.04em;text-transform:lowercase}
+.gap h3 .script{color:var(--lime)}
+.gap p{color:#E6E3FF;font-size:17px}
+/* theory of change */
+.toc{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;position:relative}
+.toc-step{background:#fff;border:2px solid var(--ink);border-radius:26px;padding:26px;position:relative}
+.toc-step .n{font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.1em}
+.toc-step h3{font-weight:900;font-size:28px;letter-spacing:-.035em;margin:10px 0 8px}
+.toc-step p{color:var(--muted);font-size:15.5px}
+.toc-step:not(:last-child)::after{content:"→";position:absolute;right:-22px;top:42%;width:30px;height:30px;border-radius:50%;background:var(--ink);color:var(--lime);display:flex;align-items:center;justify-content:center;font-weight:900;z-index:2}
+.toc-step:nth-child(1){background:var(--pink)}.toc-step:nth-child(2){background:var(--lime)}.toc-step:nth-child(3){background:var(--sky)}.toc-step:nth-child(4){background:var(--butter)}
+/* programs logic model */
+.programs{background:#fff;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{border:2px solid var(--ink);border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:12px;box-shadow:6px 6px 0 var(--ink)}
+.card .who-for{align-self:flex-start;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:5px 12px;font-weight:800;font-size:13px}
+.card h3{font-weight:900;font-size:30px;letter-spacing:-.035em;line-height:1}
+.card .hook{font-weight:700;font-size:16px}
+.lm{background:rgba(255,255,255,.82);border:2px solid var(--ink);border-radius:18px;overflow:hidden;margin-top:auto}
+.lm div{padding:12px 14px;font-size:14.5px;border-top:2px dashed var(--ink)}
+.lm div:first-child{border-top:0}
+.lm b{display:block;font-family:'DM Mono',monospace;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}
+.c-pink{background:var(--pink)}.c-lime{background:var(--lime)}.c-sky{background:var(--sky)}
+/* measurement */
+.measure-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.mbox{background:#fff;border:2px solid var(--ink);border-radius:28px;padding:34px}
+.mbox h3{font-weight:900;font-size:26px;letter-spacing:-.02em;margin-bottom:14px}
+.timeline{display:flex;flex-direction:column;gap:12px}
+.timeline div{display:flex;gap:14px;align-items:flex-start}
+.timeline b{flex:none;min-width:86px;text-align:center;border:2px solid var(--ink);border-radius:999px;padding:4px 10px;font-size:13px;font-weight:800;background:var(--lime)}
+.timeline span{font-size:15.5px;color:var(--muted);padding-top:3px}
+.metrics{display:flex;flex-wrap:wrap;gap:10px}
+.metrics span{border:2px solid var(--ink);border-radius:999px;padding:8px 14px;font-weight:800;font-size:14px}
+.metrics span:nth-child(4n+1){background:var(--pink)}.metrics span:nth-child(4n+2){background:var(--sky)}.metrics span:nth-child(4n+3){background:var(--butter)}.metrics span:nth-child(4n){background:var(--lav)}
+.mbox p.small{color:var(--muted);font-size:15px;margin-top:18px}
+/* pilot */
+.pilot{background:var(--lime);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.pilot h2 .script{color:var(--ink)}
+.pilot-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.targets{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.target{background:#fff;border:2px solid var(--ink);border-radius:22px;padding:22px;box-shadow:5px 5px 0 var(--ink)}
+.target b{display:block;font-weight:900;font-size:44px;letter-spacing:-.05em;line-height:1}
+.target p{color:var(--muted);font-size:15px;margin-top:8px}
+.budget{background:#fff;border:2px solid var(--ink);border-radius:28px;padding:30px;box-shadow:5px 5px 0 var(--ink)}
+.budget h3{font-weight:900;font-size:24px;letter-spacing:-.02em}
+.budget .total{font-weight:900;font-size:48px;letter-spacing:-.05em;line-height:1;margin:8px 0 18px}
+.row{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;margin-bottom:12px;font-size:15px;font-weight:700}
+.row i{grid-column:1/-1;height:12px;border:2px solid var(--ink);border-radius:999px;background:#fff;overflow:hidden;display:block}
+.row i::before{content:"";display:block;height:100%;background:var(--violet);width:var(--w)}
+.budget p.small{color:var(--muted);font-size:14px;margin-top:14px}
+/* capacity */
+.cap{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.capbox{background:#fff;border:2px solid var(--ink);border-radius:24px;padding:26px}
+.capbox .icon{font-size:28px}
+.capbox h3{font-weight:900;font-size:20px;margin:10px 0 6px;letter-spacing:-.02em}
+.capbox p{color:var(--muted);font-size:15.5px}
+/* community voice */
+.voices{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.voice{border:2px solid var(--ink);border-radius:24px;padding:24px;font-weight:700;font-size:17px;line-height:1.35;position:relative}
+.voice::before{content:"“";position:absolute;top:-18px;left:18px;width:38px;height:38px;border-radius:50%;border:2px solid var(--ink);background:#fff;font-family:Fraunces,serif;font-style:italic;font-size:32px;line-height:44px;text-align:center}
+.voice:nth-child(1){background:var(--butter);transform:rotate(-1deg)}.voice:nth-child(2){background:var(--pink);transform:rotate(1deg)}.voice:nth-child(3){background:var(--sky);transform:rotate(.6deg)}.voice:nth-child(4){background:#fff;transform:rotate(-.8deg)}
+.voice-note{text-align:center;color:var(--muted);font-size:14px;margin-top:26px}
+/* fund */
+.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.way{background:#fff;color:var(--ink);border:2px solid var(--ink);border-radius:28px;padding:30px;display:flex;flex-direction:column;gap:12px}
+.way .k{font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--violet)}
+.way h3{font-weight:900;font-size:26px;letter-spacing:-.02em;line-height:1.1}
+.way p{color:var(--muted)}
+.way ul{list-style:none;display:flex;flex-direction:column;gap:7px;font-size:15px;color:var(--muted)}
+.way li::before{content:"✦ ";color:var(--violet)}
+.way .btn{margin-top:auto;align-self:flex-start;padding:12px 20px;font-size:15px}
+.way.hot{background:var(--lime);box-shadow:8px 8px 0 var(--violet)}
+.way.hot ul,.way.hot p{color:var(--ink)}.way.hot .k{color:var(--ink)}
+.fund-note{text-align:center;color:#A9A7B5;font-size:14px;margin-top:26px}
+/* help */
+.help{background:var(--coral);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.help h2{color:#fff}.help h2 .script{color:var(--ink)}
+.help-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:stretch}
+.help-card{background:#fff;border:2px solid var(--ink);border-radius:28px;padding:36px;box-shadow:6px 6px 0 var(--ink)}
+.help-card h3{font-weight:900;font-size:28px;letter-spacing:-.03em;line-height:1.1}
+.help-card p{color:var(--muted);margin:12px 0 20px;font-size:17px}
+.hoods{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.hoods span{border:2px solid var(--ink);border-radius:999px;padding:7px 13px;font-weight:800;font-size:14px}
+.hoods span:nth-child(4n+1){background:var(--butter)}.hoods span:nth-child(4n+2){background:var(--pink)}.hoods span:nth-child(4n+3){background:var(--sky)}.hoods span:nth-child(4n){background:var(--lime)}
+.help-side{background:var(--ink);color:#fff;border:2px solid var(--ink);border-radius:28px;padding:34px;display:flex;flex-direction:column;gap:14px}
+.help-side h3{font-weight:900;font-size:24px}
+.help-side ul{list-style:none;display:flex;flex-direction:column;gap:12px;color:#D6D5DE}
+.help-side li::before{content:"✓ ";color:var(--lime);font-weight:900}
+/* roadmap */
+.roadmap{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.month{border:2px solid var(--ink);border-radius:28px;padding:28px;background:#fff}
+.month .mono{display:inline-block;border-radius:999px;padding:6px 12px;border:2px solid var(--ink);margin-bottom:14px;font-weight:700}
+.month h3{font-weight:900;font-size:26px;letter-spacing:-.03em;margin-bottom:12px}
+.month ul{list-style:none;display:flex;flex-direction:column;gap:10px;font-size:15.5px}
+.month li{display:flex;gap:10px}.month li::before{content:"";flex:none;width:16px;height:16px;border:2px solid var(--ink);border-radius:5px;margin-top:3px;background:#fff}
+.soon-one{border:3px dashed var(--ink);border-radius:32px;padding:56px 32px;text-align:center;background:rgba(255,255,255,.6);max-width:860px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:12px}
+.soon-one b{font-weight:900;font-size:clamp(26px,3vw,36px);letter-spacing:-.03em}
+.soon-one p{color:var(--muted);max-width:520px}
+.sticker-inline{background:var(--lime);border:2px solid var(--ink);border-radius:999px;padding:6px 14px;font-weight:800;font-size:13px;transform:rotate(-3deg)}
+.soon-card{border:2px dashed var(--ink);border-radius:28px;padding:30px;min-height:220px;display:flex;flex-direction:column;gap:10px}
+.soon-card b{font-weight:900;font-size:34px;letter-spacing:-.04em;line-height:1;margin-top:auto}
+.soon-card p{color:#2f2e36}
+@media (max-width:980px){.soon-grid{grid-template-columns:1fr}}
+.mbox.wide{max-width:1000px;margin:0 auto}
+.steps-row{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:2px solid var(--ink);border-radius:999px;overflow:hidden}
+.steps-row div{padding:14px 10px;text-align:center;border-left:2px solid var(--ink);background:#fff}
+.steps-row div:first-child{border-left:0;background:var(--lime)}
+.steps-row b{display:block;font-weight:900;font-size:18px;letter-spacing:-.02em}
+.steps-row span{font-size:13.5px;color:var(--muted);font-weight:700}
+.proof{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:-18px 0 40px}
+.proof{gap:26px}
+.proof span{font-weight:800;font-size:15px;color:#E6E3FF}
+.proof span::before{content:"✦ ";color:var(--lime)}
+@media (max-width:600px){.steps-row{grid-template-columns:1fr 1fr;border-radius:22px}.steps-row div:nth-child(3){border-left:0}.steps-row div:nth-child(n+3){border-top:2px solid var(--ink)}}
+details{background:#fff;border:2px solid var(--ink);border-radius:20px;padding:20px 24px;margin-bottom:12px}
+summary{font-weight:800;font-size:18px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:26px;line-height:.8;color:var(--violet)}
+details[open] summary::after{content:"–"}
+details p{margin-top:12px;color:var(--muted)}
+.closer{text-align:center;padding:90px 0 70px}
+.closer h2{font-size:clamp(42px,6.6vw,88px)}
+footer{border-top:2px solid var(--ink);padding:34px 0 48px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center;font-size:15px;color:var(--muted)}
+footer a{font-weight:800;text-decoration:none;color:var(--ink)}
+@media (max-width:980px){
+  .hero-grid,.gap,.measure-grid,.pilot-grid,.help-grid{grid-template-columns:1fr}
+  .stats,.cards,.ways,.roadmap{grid-template-columns:1fr}
+  .toc,.cap,.voices{grid-template-columns:1fr 1fr}
+  .toc-step::after{display:none}
+  .navlinks a:not(.btn){display:none}
+  .art-wrap{margin-top:30px}
+}
+@media (max-width:600px){
+  .wrap{padding:0 16px}
+  .hero{padding:44px 0 64px}
+  section{padding:70px 0}
+  .toc,.cap,.voices,.targets,.kpis{grid-template-columns:1fr}
+  .kpis{grid-template-columns:1fr 1fr}
+  .gap,.mbox,.help-card,.help-side{padding:26px}
+  .navlinks .btn{padding:10px 16px;font-size:14px}
+  .logo{font-size:16px}
+  .art-wrap .s1{left:0}.art-wrap .s2{right:0}
+  .dash{box-shadow:6px 6px 0 var(--ink)}
+}
+@media (prefers-reduced-motion:reduce){.marquee div{animation:none}html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="#top"><i>h</i>harmony <span>impact</span></a>
+  <div class="navlinks">
+    <a href="#need">The need</a>
+    <a href="#programs">Programs</a>
+    <a href="#impact">Impact</a>
+    <a href="#help">Get help</a>
+    <a class="btn" href="#fund">Fund our work</a>
+  </div>
+</div></nav>
+
+<!-- HERO: the mission in one breath, two clear doors -->
+<header class="hero paper" id="top"><div class="wrap hero-grid">
+  <div>
+    <h1>bridging the <span class="hl">digital divide.</span></h1>
+    <div class="sub script">Building stronger communities.</div>
+    <p class="lede">Harmony Impact is a mission-driven community initiative. We give the people and neighborhoods left behind by Charlotte's growth <b>free access to the digital tools, skills, and support</b> they need to build thriving businesses and organizations.</p>
+    <div class="ctas">
+      <a class="btn" href="#fund">Fund our work <span>→</span></a>
+      <a class="btn white" href="#help">Get free help</a>
+    </div>
+  </div>
+  <div class="art-wrap">
+    <div class="art"><svg viewBox="0 0 520 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of neighbors helping each other grow a local business">
+  <defs>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#2a2160" flood-opacity=".16"/></filter>
+  </defs>
+  <!-- backdrop -->
+  <path d="M60 120 C110 40 260 20 360 60 C470 100 520 200 490 300 C460 400 330 440 220 430 C110 420 20 360 20 260 C20 200 30 160 60 120Z" fill="#E7E4FF"/>
+  <circle cx="455" cy="95" r="34" fill="#C2FA0F"/>
+  <!-- ground shadows -->
+  <ellipse cx="260" cy="404" rx="210" ry="14" fill="#D3CEF6"/>
+  <!-- storefront -->
+  <rect x="34" y="170" width="140" height="232" rx="8" fill="#FFFFFF"/>
+  <rect x="34" y="170" width="140" height="232" rx="8" fill="none" stroke="#E2DFF5" stroke-width="2"/>
+  <g>
+    <path d="M26 150 H182 L176 190 H32Z" fill="#EE6A4D"/>
+    <path d="M52 150 L48 190 H64 L66 150Z M86 150 L84 190 H100 L100 150Z M120 150 L120 190 H136 L134 150Z M154 150 L156 190 H170 L168 150Z" fill="#FFD3C7"/>
+    <path d="M32 190 q8 12 16 0 q8 12 16 0 q8 12 16 0 q8 12 16 0 q8 12 16 0 q8 12 16 0 q8 12 16 0 q8 12 16 0 q4 6 8 0Z" fill="#EE6A4D"/>
+  </g>
+  <rect x="50" y="222" width="108" height="78" rx="8" fill="#A8DCFF"/>
+  <path d="M60 300 q8-30 24-30 q14 0 20 30Z" fill="#7FC28E"/>
+  <rect x="66" y="288" width="26" height="14" rx="3" fill="#C9734E"/>
+  <rect x="118" y="244" width="30" height="14" rx="7" fill="#5445FF"/>
+  <text x="133" y="254.5" font-family="Montserrat,Arial" font-weight="900" font-size="8" fill="#fff" text-anchor="middle">OPEN</text>
+  <rect x="62" y="318" width="84" height="84" rx="6" fill="#FFE58A"/>
+  <circle cx="132" cy="362" r="4" fill="#161616"/>
+  <!-- person 1: woman with afro holding laptop -->
+  <rect x="220" y="330" width="14" height="66" rx="7" fill="#2B2A3A"/>
+  <rect x="240" y="330" width="14" height="66" rx="7" fill="#2B2A3A"/>
+  <ellipse cx="226" cy="398" rx="12" ry="6" fill="#5445FF"/>
+  <ellipse cx="249" cy="398" rx="12" ry="6" fill="#5445FF"/>
+  <circle cx="237" cy="208" r="36" fill="#2A1A12"/>
+  <rect x="230" y="236" width="14" height="16" rx="6" fill="#7A4B30"/>
+  <path d="M202 300 C202 262 214 248 237 248 C260 248 272 262 272 300 V340 H202Z" fill="#FFC94D"/>
+  <circle cx="237" cy="222" r="22" fill="#8B5A3C"/>
+  <circle cx="229" cy="222" r="2.2" fill="#2A1A12"/><circle cx="245" cy="222" r="2.2" fill="#2A1A12"/>
+  <path d="M231 231 q6 5 12 0" stroke="#2A1A12" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <circle cx="224" cy="229" r="3.5" fill="#E07B63" opacity=".6"/><circle cx="250" cy="229" r="3.5" fill="#E07B63" opacity=".6"/>
+  <!-- laptop -->
+  <path d="M196 254 H276 L272 300 H200Z" fill="#2E2D3B"/>
+  <rect x="204" y="260" width="64" height="34" rx="3" fill="#FFB3C0"/>
+  <rect x="212" y="282" width="8" height="8" rx="1.5" fill="#5445FF"/><rect x="224" y="276" width="8" height="14" rx="1.5" fill="#5445FF"/><rect x="236" y="270" width="8" height="20" rx="1.5" fill="#5445FF"/><rect x="248" y="264" width="8" height="26" rx="1.5" fill="#C2FA0F"/>
+  <rect x="188" y="300" width="96" height="8" rx="4" fill="#C9C6E3"/>
+  <circle cx="198" cy="303" r="7" fill="#8B5A3C"/><circle cx="274" cy="303" r="7" fill="#8B5A3C"/>
+  <!-- person 2: man pointing at laptop -->
+  <rect x="306" y="334" width="15" height="62" rx="7" fill="#3E3D4E"/>
+  <rect x="327" y="334" width="15" height="62" rx="7" fill="#3E3D4E"/>
+  <ellipse cx="312" cy="398" rx="12" ry="6" fill="#161616"/>
+  <ellipse cx="336" cy="398" rx="12" ry="6" fill="#161616"/>
+  <rect x="317" y="240" width="14" height="16" rx="6" fill="#E0A88A"/>
+  <path d="M290 304 C290 266 302 252 324 252 C346 252 358 266 358 304 V344 H290Z" fill="#5445FF"/>
+  <path d="M300 272 C284 276 276 270 268 262" stroke="#5445FF" stroke-width="16" stroke-linecap="round" fill="none"/>
+  <circle cx="264" cy="259" r="7" fill="#F2C4A6"/>
+  <circle cx="324" cy="225" r="22" fill="#F2C4A6"/>
+  <path d="M301 224 C298 200 316 194 328 195 C344 196 350 208 347 220 C340 208 322 206 303 226Z" fill="#B5562D"/>
+  <circle cx="312" cy="232" r="3.5" fill="#F09C86" opacity=".6"/><circle cx="337" cy="232" r="3.5" fill="#F09C86" opacity=".6"/>
+  <circle cx="317" cy="225" r="2.2" fill="#161616"/><circle cx="332" cy="225" r="2.2" fill="#161616"/>
+  <path d="M318 235 q6 5 12 0" stroke="#3A2418" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <!-- person 3: woman in headwrap with phone -->
+  <rect x="418" y="370" width="12" height="28" rx="6" fill="#EBC19C"/>
+  <rect x="436" y="370" width="12" height="28" rx="6" fill="#EBC19C"/>
+  <ellipse cx="423" cy="399" rx="11" ry="5" fill="#EE6A4D"/>
+  <ellipse cx="443" cy="399" rx="11" ry="5" fill="#EE6A4D"/>
+  <rect x="426" y="250" width="14" height="14" rx="6" fill="#D9A97F"/>
+  <path d="M400 380 L410 284 C412 266 422 260 433 260 C444 260 454 266 456 284 L466 380Z" fill="#33A6A0"/>
+  <path d="M456 284 C470 272 478 258 482 242" stroke="#33A6A0" stroke-width="15" stroke-linecap="round" fill="none"/>
+  <rect x="472" y="216" width="22" height="36" rx="5" fill="#161616"/>
+  <rect x="475" y="220" width="16" height="26" rx="3" fill="#A8DCFF"/>
+  <circle cx="483" cy="250" r="7" fill="#EBC19C"/>
+  <path d="M408 250 C404 214 418 204 434 204 C452 204 462 216 458 250 C452 256 414 256 408 250Z" fill="#161616"/><circle cx="433" cy="236" r="20" fill="#EBC19C"/>
+  <path d="M412 236 C410 214 422 206 434 206 C448 206 458 216 455 234 C446 224 430 220 420 226 C418 230 414 233 412 236Z" fill="#161616"/>
+  <rect x="444" y="214" width="12" height="5" rx="2.5" fill="#C2FA0F" transform="rotate(-20 450 216)"/>
+  <circle cx="426" cy="238" r="2" fill="#2A1A12"/><circle cx="440" cy="238" r="2" fill="#2A1A12"/>
+  <path d="M428 246 q5 4 10 0" stroke="#2A1A12" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- map pin above phone -->
+  <path d="M483 152 C470 152 462 162 462 172 C462 188 483 206 483 206 C483 206 504 188 504 172 C504 162 496 152 483 152Z" fill="#EE6A4D"/>
+  <circle cx="483" cy="172" r="7" fill="#fff"/>
+  <!-- floating review card -->
+  <g filter="url(#sh)">
+    <rect x="300" y="104" width="148" height="56" rx="14" fill="#fff"/>
+  </g>
+  <circle cx="324" cy="132" r="13" fill="#FFE58A"/>
+  <path d="M324 124 l2.6 5.4 5.8.8 -4.2 4.1 1 5.8 -5.2-2.8 -5.2 2.8 1-5.8 -4.2-4.1 5.8-.8Z" fill="#E9A100"/>
+  <text x="344" y="128" font-family="Montserrat,Arial" font-weight="800" font-size="13" fill="#161616">4.9 ★★★★★</text>
+  <rect x="344" y="138" width="86" height="7" rx="3.5" fill="#E7E4FF"/>
+  <!-- floating heart bubble -->
+  <g filter="url(#sh)"><circle cx="196" cy="140" r="26" fill="#fff"/></g>
+  <path d="M196 151 l-11-10 c-7-7 3-17 11-9 c8-8 18 2 11 9Z" fill="#EE6A4D"/>
+  <!-- floating growth chip -->
+  <g filter="url(#sh)"><rect x="352" y="178" width="78" height="30" rx="15" fill="#5445FF"/></g>
+  <text x="391" y="198" font-family="Montserrat,Arial" font-weight="800" font-size="12" fill="#C2FA0F" text-anchor="middle">↑ found</text>
+  <!-- sparkles -->
+  <path d="M262 150 l3 8 8 3 -8 3 -3 8 -3-8 -8-3 8-3Z" fill="#5445FF"/>
+  <path d="M120 112 l2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5-6 -6-2.5 6-2.5Z" fill="#EE6A4D"/>
+  <path d="M500 300 l2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5-6 -6-2.5 6-2.5Z" fill="#5445FF"/>
+</svg>
+</div>
+    <div class="sticker s1">made in the 704 ✦</div>
+    <div class="sticker s2">neighbors helping neighbors</div>
+  </div>
+</div>
+</div></header>
+
+<div class="marquee" aria-hidden="true"><div>
+  BRIDGING THE DIGITAL DIVIDE<span>✦</span>BUILDING STRONGER COMMUNITIES<span>✦</span>DIGITAL EQUITY<span>✦</span>SMALL BUSINESS GROWTH<span>✦</span>WORKFORCE SKILLS<span>✦</span>ECONOMIC MOBILITY<span>✦</span>MADE IN THE 704<span>✦</span>BRIDGING THE DIGITAL DIVIDE<span>✦</span>BUILDING STRONGER COMMUNITIES<span>✦</span>DIGITAL EQUITY<span>✦</span>SMALL BUSINESS GROWTH<span>✦</span>WORKFORCE SKILLS<span>✦</span>ECONOMIC MOBILITY<span>✦</span>MADE IN THE 704<span>✦</span>
+</div></div>
+
+<!-- MISSION: the why, said plainly -->
+<section class="paper mission"><div class="wrap">
+  <div class="mission-card">
+    <span class="tag">Our mission</span>
+    <p class="mission-line">Charlotte is one of the fastest-growing cities in America. <span class="script">We're here to make sure that growth reaches everyone.</span></p>
+    <p class="mission-sub">Too many hardworking business owners and community organizations are shut out of the digital economy. Their work is good enough. What's missing is access to the tools, training, and support. We exist to change that, for free, one neighborhood at a time.</p>
+  </div>
+  <div class="pillars">
+    <div class="pillar" style="background:var(--pink)"><span class="mono">01</span><h3>Digital access</h3><p>Free expert support to get local businesses and nonprofits found online.</p></div>
+    <div class="pillar" style="background:var(--lime)"><span class="mono">02</span><h3>Digital education</h3><p>Hands-on training, so owners and staff keep the skills for good.</p></div>
+    <div class="pillar" style="background:var(--sky)"><span class="mono">03</span><h3>Economic empowerment</h3><p>More customers, more revenue, and more jobs that stay in the community.</p></div>
+  </div>
+</div></section>
+
+
+<!-- THE NEED: data first, then the human gap -->
+<section id="need" class="dark"><div class="wrap">
+  <div class="sec-head">
+    <span class="tag">The need</span>
+    <h2>talent is everywhere. <span class="script">visibility isn't.</span></h2>
+    <p>Charlotte is booming, but not everyone has a fair shot at that growth. Today, opportunity starts online, and too many great local businesses and nonprofits are being left out.</p>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>#1 &amp; 38th</b><p>Charlotte added more new residents than any U.S. city in 2025, yet ranks 38th of the 50 largest cities for economic mobility. The growth isn't reaching everyone.</p></div>
+    <div class="stat"><b>1 in 6</b><p>small businesses still has no website. Without one, they're invisible to the customers searching for them right now.</p></div>
+    <div class="stat"><b>6% → 45%</b><p>In one year, the share of people asking AI tools for local recommendations jumped from 6% to 45%. The bar keeps rising, and businesses without access fall further behind.</p></div>
+  </div>
+  <div class="gap">
+    <h3>the missing piece is <span class="script">digital.</span></h3>
+    <p>Customers find businesses on Google, Maps, social media, and now AI search. Big companies pay agencies and data teams to win there. Neighborhood businesses and community nonprofits, often doing better work, go unseen. That gap costs them customers, donors, and growth, and it costs our neighborhoods the jobs and services that come with them.</p>
+  </div>
+</div></section>
+
+<!-- PROGRAMS: logic-model cards -->
+<section id="programs" class="programs"><div class="wrap">
+  <div class="sec-head">
+    <span class="tag">Our programs</span>
+    <h2>three programs. <span class="script">one mission.</span></h2>
+    <p>Each one is free for participants, built around one clear goal, and measured from day one.</p>
+  </div>
+  <div class="cards">
+    <article class="card c-pink">
+      <span class="who-for">For nonprofits</span>
+      <h3>Digital Access</h3>
+      <p class="hook">The marketing team community nonprofits can't afford to hire, provided free.</p>
+      <div class="lm">
+        <div><b>What we do</b>Google Ad Grants setup and management, website and tracking fixes, volunteer and donor campaigns</div>
+        <div><b>How we'll know it worked</b>More donations, registrations, volunteers, and qualified website visitors</div>
+      </div>
+    </article>
+    <article class="card c-lime">
+      <span class="who-for">For entrepreneurs</span>
+      <h3>Digital Academy</h3>
+      <p class="hook">Free, hands-on workshops where owners leave with the work done.</p>
+      <div class="lm">
+        <div><b>What we do</b>Workshops on Google profiles, ads, tracking, and AI search, plus templates and guides</div>
+        <div><b>How we'll know it worked</b>Skills retained, businesses easier to find, more customer inquiries</div>
+      </div>
+    </article>
+    <article class="card c-sky">
+      <span class="who-for">For small businesses</span>
+      <h3>Community Growth Lab</h3>
+      <p class="hook">A grant-funded growth partner: the same strategic support our paying clients get, for businesses that couldn't otherwise afford it.</p>
+      <div class="lm">
+        <div><b>What we do</b>A growth strategy for each business, hands-on marketing execution, and monthly business reviews</div>
+        <div><b>How we'll know it worked</b>New customers, revenue growth, and jobs created or kept</div>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<!-- MEASUREMENT: how we prove it -->
+<section id="impact" class="paper"><div class="wrap">
+  <div class="sec-head">
+    <span class="tag">Measurement</span>
+    <h2>measured, <span class="script">not guessed.</span></h2>
+    <p>Every partner gets a baseline, check-ins, and a final report. Every funder gets an annual impact report.</p>
+  </div>
+  <div class="mbox wide">
+    <div class="steps-row"><div><b>Day 0</b><span>Baseline</span></div><div><b>30 days</b><span>Launch check</span></div><div><b>90 days</b><span>Progress report</span></div><div><b>180 days</b><span>Lasting results</span></div></div>
+    <div class="metrics" style="justify-content:center;margin-top:26px"><span>Organizations served</span><span>People trained</span><span>New customers</span><span>Donations raised</span><span>Volunteers recruited</span><span>Revenue growth</span><span>Jobs created or kept</span><span>Ad Grants activated</span></div>
+    <p class="small" style="text-align:center">Results are shared with participant permission. Funders see the totals, and individual finances stay confidential.</p>
+  </div>
+</div></section>
+
+<!-- FUND: grants first -->
+<section id="fund" class="dark"><div class="wrap">
+  <div class="sec-head">
+    <span class="tag">Fund our work</span>
+    <h2>invest in the businesses <span class="script">that build neighborhoods.</span></h2>
+    <p>We partner with foundations, corporate giving programs, and public funders who believe local economic growth should reach every neighborhood.</p>
+  </div>
+  <div class="proof"><span>Proven model, used with paying clients</span><span>Lean, with low overhead</span><span>Every result measured</span><span>Rooted in Charlotte</span></div>
+  <div class="ways">
+    <div class="way hot"><span class="k">Foundations and public funders</span><h3>Grants</h3><p>Fund a program or a Community Growth Lab cohort.</p><ul><li>Clear scope, budget, and outcomes</li><li>Quarterly progress updates</li><li>Annual public impact report</li></ul><a class="btn" href="mailto:hello@digitalharmony.co?subject=Harmony%20Impact%20grant%20inquiry">Request our proposal →</a></div>
+    <div class="way"><span class="k">Corporate partners</span><h3>Program sponsorship</h3><p>Sponsor a workshop series or a Growth Lab cohort.</p><ul><li>Named program recognition</li><li>Employee volunteer opportunities</li><li>Impact reporting for your team</li></ul><a class="btn white" href="https://zbooking.us/jUOub">Book a call →</a></div>
+    <div class="way"><span class="k">Businesses and professionals</span><h3>In-kind support</h3><p>Donate space, tools, or skills.</p><ul><li>Host a workshop</li><li>Donate software or services</li><li>Join our volunteer network</li></ul><a class="btn white" href="mailto:hello@digitalharmony.co?subject=Harmony%20Impact%20in-kind%20support">Offer support →</a></div>
+  </div>
+  <p class="fund-note">We're establishing a fiscal sponsorship so contributions can be tax-deductible. Ask us for the latest.</p>
+</div></section>
+
+<!-- GET HELP: the door for the community -->
+<section id="help" class="help"><div class="wrap">
+  <div class="sec-head">
+    <span class="tag">For businesses and nonprofits</span>
+    <h2>you built it. <span class="script">let's get you found.</span></h2>
+  </div>
+  <div class="help-grid">
+    <div class="help-card">
+      <h3>Free marketing help, training, and tools.</h3>
+      <p>We center Black-owned businesses and the nonprofits that serve Charlotte's historically underinvested neighborhoods. Programs are open to anyone who meets the program criteria.</p>
+      <div class="hoods"><span>Historic West End</span><span>Beatties Ford Road</span><span>West Boulevard</span><span>Sugar Creek</span><span>Freedom Drive</span><span>and beyond</span></div>
+      <a class="btn" href="mailto:hello@digitalharmony.co?subject=Harmony%20Impact%3A%20I%20need%20help">Apply for free help →</a>
+    </div>
+    <div class="help-side">
+      <h3>Our promise to you</h3>
+      <ul>
+        <li>It's free, with no catch</li>
+        <li>Every account stays in your name</li>
+        <li>Plain English, always</li>
+        <li>Real numbers on what changed</li>
+        <li>We train your team before we hand it off</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- PROJECTS -->
+<section id="projects" class="paper"><div class="wrap">
+  <div class="sec-head">
+    <span class="tag">Our projects</span>
+    <h2>projects <span class="script">coming soon.</span></h2>
+      </div>
+  <div class="soon-one"><span class="sticker-inline">✦ in progress ✦</span><b>Our first stories are on the way.</b><p>This is where you'll see the businesses and nonprofits we partner with, and what changed for them.</p></div>
+  <div class="ctas" style="justify-content:center;margin-top:36px"><a class="btn white" href="#help">Want to be one of our first stories? Apply →</a></div>
+</div></section>
+
+<!-- FAQ: funder and community questions -->
+<section id="faq" style="background:#fff;border-top:2px solid var(--ink)"><div class="wrap" style="max-width:860px">
+  <div class="sec-head"><span class="tag">FAQ</span><h2>good <span class="script">questions.</span></h2></div>
+  <details><summary>Is Harmony Impact a nonprofit?</summary><p>Harmony Impact is a mission-driven community initiative founded by Digital Harmony, a Charlotte marketing agency. We're establishing a fiscal sponsorship so grants and donations can be received through a 501(c)(3) partner while we build our track record.</p></details>
+  <details><summary>How are grant dollars used?</summary><p>Grants fund program delivery, workshops, and measurement. Every funder receives a budget, progress updates, and a final report showing what their support made possible.</p></details>
+  <details><summary>How do you choose who you serve?</summary><p>We center Black-owned businesses and organizations in historically underinvested Charlotte neighborhoods. Programs are open to anyone who meets the program criteria, with priority for organizations facing real economic barriers.</p></details>
+  <details><summary>What is Google Ad Grants?</summary><p>A Google program that gives eligible nonprofits up to $10,000 a month in free Google search ads. It's ad credit, so it doesn't cover operating costs, but it can bring far more people to a nonprofit's door. We help nonprofits qualify and stay eligible.</p></details>
+</div></section>
+
+<div class="closer paper"><div class="wrap">
+  <h2>help us get charlotte <span class="hl">found.</span></h2>
+  <div class="ctas" style="justify-content:center;margin-top:30px"><a class="btn" href="#fund">Fund our work <span>→</span></a><a class="btn white" href="#help">Get free help</a></div>
+</div></div>
+
+<footer><div class="wrap">
+  <span><b style="color:var(--ink)">Harmony Impact</b> · Founded by Digital Harmony · Charlotte, NC</span>
+  <span><a href="https://www.digitalharmony.co">digitalharmony.co</a> · <a href="mailto:hello@digitalharmony.co">hello@digitalharmony.co</a></span>
+</div></footer>
+
+</body>
+</html>
